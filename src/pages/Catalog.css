@@ -1,0 +1,37 @@
+.catalog {
+  padding: 2rem 1rem;
+  flex: 1;
+}
+
+.catalog h1 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+}
+
+.filters {
+  margin-bottom: 2rem;
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.btn-filter {
+  border: none;
+  border-radius: 999px;
+  padding: 0.45rem 1rem;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.btn-filter.active {
+  box-shadow: 0 0 0 2px #1d4ed8;
+}
+
+.product-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.1rem;
+  justify-content: center;
+}
